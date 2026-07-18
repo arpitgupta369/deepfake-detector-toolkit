@@ -1,0 +1,7 @@
+# Core image-forensics dependencies
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Optional: enables --video frame sampling. The toolkit runs fine without it;
+# video features are guarded behind an availability check.
+# opencv-python>=4.8.0
